@@ -1,3 +1,8 @@
+MENU
+
+* [ユーザ作成](#user-new)
+* [ユーザ情報取得](#user-get)
+
 ## <h2 name="user-new">ユーザ作成
 
 | Item          | Description   |
