@@ -5,12 +5,6 @@ MENU
     * [ユーザ作成](#user-create)
 * [課金](#money)
 
-## 共通Prams
-
-| Prams         | Description   |
-| ------------- | ------------- |
-| session_id    | セッションID   |
-
 ## <h2 name="login">ログイン
 
 ユーザ認証
@@ -85,6 +79,7 @@ MENU
 
 | Prams         | Description   |
 | ------------- | ------------- |
+| session_id    | セッションID   |
 
 ### Response
 
