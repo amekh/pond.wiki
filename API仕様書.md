@@ -17,9 +17,15 @@ MENU
 
 ### Response
 
+| Prams         | Description   |
+| ------------- | ------------- |
+| result_code   | 結果コード     |
+| err_msg       | エラーメッセージ     |
+
+### Example
 ```javascript
 {
-  resp_code: "0",
+  result_code: "0",
   err_msg: ""
 }
 ```
