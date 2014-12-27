@@ -19,8 +19,7 @@ MENU
 
 | Prams         | Description   |
 | ------------- | ------------- |
-| user          | ユーザ名       |
-| password      | パスワード     |
+| device_id     | デバイスID     |
 
 ### Response
 
@@ -39,20 +38,19 @@ MENU
 
 ## <h2 name="user">ユーザ情報
 
-ユーザ認証を行う
+ユーザ情報登録
 
 | Item          | Description   |
 | ------------- | ------------- |
 | Method        | POST          |
-| Action        | /login        |
-| Moc           | [http:/hogehoge.com/login](http:/hogehoge.com/login) |
+| Action        | /user         |
+| Moc           | [http:/hogehoge.com/user](http:/hogehoge.com/user) |
 
 ### Request
 
 | Prams         | Description   |
 | ------------- | ------------- |
-| user          | ユーザ名       |
-| password      | パスワード     |
+| device_id     | デバイスID     |
 
 ### Response
 
