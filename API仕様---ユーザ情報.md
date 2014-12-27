@@ -1,7 +1,5 @@
 # <h2 name="user">ユーザ情報
 
-aaaa
-
 ### <h2 name="user-new">ユーザ作成
 
 | Item          | Description   |
