@@ -5,6 +5,8 @@ Gitを運用するためのフローを記載します。
     * [1. branch](#user-content-1-branch)
     * [2. flow](#user-content-2-flow)
     * [3. commit](#user-content-3-commit)
+    * [4. レビュー](#user-content-4-レビュー)
+    * [5. タグ](#user-content-5-タグ)
 
 # <a id="git-flow">Git flow
 
