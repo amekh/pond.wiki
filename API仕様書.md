@@ -17,7 +17,7 @@ MENU
 
 ### Response
 
-**成功**
+* Success
 ```javascript
 {
   resp_code: "0",
@@ -25,7 +25,7 @@ MENU
 }
 ```
 
-**失敗**
+* Fail
 ```javascript
 {
   resp_code: "500",
