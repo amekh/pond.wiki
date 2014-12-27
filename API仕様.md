@@ -2,7 +2,8 @@ MENU
 
 * [ログイン](#login)
 * [ユーザ情報](#user)
-    * [ユーザ作成](#user-create)
+    * [ユーザ作成](#user-new)
+    * [ユーザ情報取得](#user-get)
 * [課金](#money)
 
 ## <h2 name="login">ログイン
@@ -38,7 +39,7 @@ MENU
 
 ## <h2 name="user">ユーザ情報
 
-ユーザ情報登録
+### <h2 name="user-new">ユーザ情報登録
 
 | Item          | Description   |
 | ------------- | ------------- |
@@ -67,7 +68,7 @@ MENU
 }
 ```
 
-ユーザ情報取得
+### <h2 name="user-get">ユーザ情報取得
 
 | Item          | Description   |
 | ------------- | ------------- |
