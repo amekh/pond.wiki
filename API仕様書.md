@@ -12,6 +12,7 @@ MENU
 | ------------- | ------------- |
 | Method        | POST          |
 | Action        | /login        |
+| Minify        | http:/hogehoge.com/login |
 
 ### Request
 
