@@ -2,7 +2,7 @@ MENU
 
 * [ログイン](#login)
 * [ユーザ情報](#user)
-** [ユーザ作成](#user-create)
+    * [ユーザ作成](#user-create)
 * [課金](#money)
 
 ## <h2 name="login">ログイン
