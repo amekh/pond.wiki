@@ -118,7 +118,7 @@ MENU
 
 | Prams         | Description   |
 | ------------- | ------------- |
-| device_id     | デバイスID     |
+| session_id    | セッションID     |
 | user_name     | 変更するユーザ名 |
 
 ### Response
