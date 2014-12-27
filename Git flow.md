@@ -1,4 +1,4 @@
-開発の進め方を記載します。
+Gitを運用するためのフローを記載します。
 
 # Table of Contents
 * [Git flow](#git-flow)
