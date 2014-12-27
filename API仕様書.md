@@ -8,6 +8,11 @@ MENU
 
 ユーザ認証を行う
 
+| Item          | Description   |
+| ------------- | ------------- |
+| Method        | POST          |
+| Action        | /login        |
+
 ### Request
 
 | Prams         | Description   |
