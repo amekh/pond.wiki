@@ -1,4 +1,4 @@
-### <h2 name="user-new">ユーザ作成
+## <h2 name="user-new">ユーザ作成
 
 | Item          | Description   |
 | ------------- | ------------- |
@@ -27,7 +27,7 @@
 }
 ```
 
-### <h2 name="user-get">ユーザ情報取得
+## <h2 name="user-get">ユーザ情報取得
 
 | Item          | Description   |
 | ------------- | ------------- |
@@ -64,7 +64,7 @@
 }
 ```
 
-### <h2 name="user-update">ユーザ情報更新
+## <h2 name="user-update">ユーザ情報更新
 
 | Item          | Description   |
 | ------------- | ------------- |
