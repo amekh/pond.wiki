@@ -5,7 +5,11 @@ MENU
     * [ユーザ作成](#user-create)
 * [課金](#money)
 
-## <h2 name="login">ログイン
+共通Prams
+
+| Prams         | Description   |
+| ------------- | ------------- |
+| session_id    | セッションID   |
 
 ユーザ認証を行う
 
@@ -51,6 +55,34 @@ MENU
 | Prams         | Description   |
 | ------------- | ------------- |
 | device_id     | デバイスID     |
+
+### Response
+
+| Prams         | Description   |
+| ------------- | ------------- |
+| result_code   | 結果コード     |
+| err_msg       | エラーメッセージ |
+
+### Example
+```javascript
+{
+  result_code: "0",
+  err_msg: ""
+}
+```
+
+ユーザ情報取得
+
+| Item          | Description   |
+| ------------- | ------------- |
+| Method        | GET           |
+| Action        | /user/:device_id |
+| Moc           | [http:/hogehoge.com/user/Wd3vo2DsA21dSv35122DAx](http:/hogehoge.com/user) |
+
+### Request
+
+| Prams         | Description   |
+| ------------- | ------------- |
 
 ### Response
 
