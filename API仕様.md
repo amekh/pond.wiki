@@ -86,12 +86,20 @@ MENU
 
 | Prams         | Description   |
 | ------------- | ------------- |
+| user_name     | ユーザ名       |
+| level         | レベル         |
+| stamina       | スタミナ       |
+| experience    | 経験値         |
 | result_code   | 結果コード     |
 | err_msg       | エラーメッセージ |
 
 ### Example
 ```javascript
 {
+  user_name: "matz"
+  level: "91"
+  stamina: "100"
+  experience: "9982"
   result_code: "0",
   err_msg: ""
 }
