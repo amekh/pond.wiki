@@ -20,7 +20,7 @@ MENU
 | Prams         | Description   |
 | ------------- | ------------- |
 | result_code   | 結果コード     |
-| err_msg       | エラーメッセージ     |
+| err_msg       | エラーメッセージ |
 
 ### Example
 ```javascript
