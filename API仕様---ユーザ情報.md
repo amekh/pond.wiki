@@ -1,4 +1,4 @@
-# <h2 name="user">ユーザ情報
+<h2 name="user">ユーザ情報
 
 ### <h2 name="user-new">ユーザ作成
 
