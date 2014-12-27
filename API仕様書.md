@@ -17,11 +17,19 @@ MENU
 
 ### Response
 
+**成功**
 ```javascript
 {
-  result: "success",
-  err_code: "0",
+  resp_code: "0",
   err_msg: ""
+}
+```
+
+**失敗**
+```javascript
+{
+  resp_code: "500",
+  err_msg: "認証エラー"
 }
 ```
 
