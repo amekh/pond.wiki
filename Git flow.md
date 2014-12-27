@@ -3,7 +3,7 @@ Gitを運用するためのフローを記載します。
 # Table of Contents
 * [Git flow](#git-flow)
     * [1. branch](#user-content-1-branch)
-    * [2. flow](#user-content-2-flow)
+    * [2. フロー](#user-content-2-フロー)
     * [3. commit](#user-content-3-commit)
     * [4. レビュー](#user-content-4-レビュー)
     * [5. タグ](#user-content-5-タグ)
@@ -16,7 +16,7 @@ Gitを運用するためのフローを記載します。
 * develop ・・・ 開発用のマスタブランチ、常にデプロイできる状態にする
 * task-branch ・・・ Redmine、issuesのチケット毎に１ブランチ切る
 
-### 2. flow
+### 2. フロー
 
 1. redmine、issuesでチケット発行
 2. developからチケットに紐づくtask-branchを切る
