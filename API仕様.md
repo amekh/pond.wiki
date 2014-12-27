@@ -4,6 +4,7 @@ MENU
 * [ユーザ情報](#user)
     * [ユーザ作成](#user-new)
     * [ユーザ情報取得](#user-get)
+    * [ユーザ情報更新](#user-update)
 * [課金](#money)
 
 ## <h2 name="login">ログイン
@@ -100,6 +101,36 @@ MENU
   level: "91"
   stamina: "100"
   experience: "9982"
+  result_code: "0",
+  err_msg: ""
+}
+```
+
+### <h2 name="user-update">ユーザ情報更新
+
+| Item          | Description   |
+| ------------- | ------------- |
+| Method        | PUT           |
+| Action        | /user/:device_id |
+| Moc           | [http:/hogehoge.com/user](http:/hogehoge.com/user) |
+
+### Request
+
+| Prams         | Description   |
+| ------------- | ------------- |
+| device_id     | デバイスID     |
+| user_name     | 変更するユーザ名 |
+
+### Response
+
+| Prams         | Description   |
+| ------------- | ------------- |
+| result_code   | 結果コード     |
+| err_msg       | エラーメッセージ |
+
+### Example
+```javascript
+{
   result_code: "0",
   err_msg: ""
 }
