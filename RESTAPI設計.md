@@ -1,5 +1,3 @@
-# REST準拠のAPI設計
-
 **Representational State Transfer(REST)**  
 リソースはURIで表現し、リソースに対しての処理に必要な情報を  
 パラメタとして渡すようにする。
