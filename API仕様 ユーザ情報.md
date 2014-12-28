@@ -2,6 +2,7 @@ MENU
 
 * [ユーザ作成](#user-new)
 * [ユーザ情報取得](#user-get)
+* [ユーザ情報更新](#user-update)
 
 ## <h2 name="user-new">ユーザ作成
 
