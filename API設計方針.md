@@ -33,3 +33,13 @@ REST準拠なURI
 ユーザ情報の更新: [PUT] http://hogehoge.com/user
 ユーザの投稿記事: [GET] http://hogehoge.com/user/1/post/921
 ```
+
+## 3. バージョン
+
+APIを公開すると予想される場合は、バージョン管理します。
+
+```
+ユーザ情報取得:   [GET] http://hogehoge.com/v1/user/1
+```
+
+後方互換性がない変更を行った場合、バージョンを上げてAPIを公開する。
